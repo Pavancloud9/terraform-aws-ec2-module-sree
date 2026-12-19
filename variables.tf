@@ -17,3 +17,5 @@ variable "tags" {
         Name = "terraform"
     }
 }
+g
+
